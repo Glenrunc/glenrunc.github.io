@@ -120,14 +120,17 @@
         </svg>
       </figure>
       <div>
-        <h3><a href="https://github.com/Glenrunc/sysrev-search">sysrev-search</a></h3>
+        <h3><a href="https://github.com/Glenrunc/litpilot">litpilot</a></h3>
         <p class="venue">Open-source tool, early development</p>
         <p class="tldr">
-          Automates the search phase of a systematic review, which usually takes one to two weeks: search strings in
-          each database's own syntax, direct search of open sources (OpenAlex, PubMed, Europe PMC, Semantic Scholar,
-          arXiv), deduplication with a merge log, citation chasing and PRISMA-S reporting. Web interface and MCP server.
+          Runs a literature review (systematic, scoping or rapid) with Claude, from the search to data charting, and
+          logs every decision for the methods section: search strings in each database's own syntax, direct search of
+          open sources (OpenAlex, PubMed, Europe PMC, Semantic Scholar, arXiv), deduplication with a merge log,
+          citation chasing, two independent screening passes with Cohen's kappa, full-text decisions and data charting
+          backed by quotes checked against the article, and PRISMA-S reporting. Each step is a separate MCP tool, so a
+          review can stop after the search or import screening done in Rayyan or Covidence.
         </p>
-        <p class="item-links"><a href="https://github.com/Glenrunc/sysrev-search">code</a></p>
+        <p class="item-links"><a href="https://github.com/Glenrunc/litpilot">code</a></p>
       </div>
     </article>
 
@@ -154,7 +157,7 @@
         <p class="venue">Scoping review, in progress</p>
         <p class="tldr">
           What is known about keeping customer data out of the prompts sent to AI coding assistants? A scoping review
-          (PICOC framework, PRISMA-ScR reporting) whose search phase runs on sysrev-search.
+          (PICOC framework, PRISMA-ScR reporting) whose search and screening run on litpilot.
         </p>
         <p class="item-links"><a href="https://github.com/Glenrunc/ai-code-anonymization">protocol &amp; code</a></p>
       </div>
