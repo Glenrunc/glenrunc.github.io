@@ -1,78 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <meta name="description" content="Portfolio of Mattéo Pourcine — AI Systems Engineer, computer vision and deep learning.">
-    <meta name="author" content="Mattéo Pourcine">
-    <title>Mattéo Pourcine | AI Systems Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mattéo Pourcine</title>
+  <meta name="description" content="Mattéo Pourcine, AI research engineer: multimodal AI (LLMs, VLMs, GNNs), fact-checking and computer vision.">
+  <meta name="author" content="Mattéo Pourcine">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<main>
 
-    <!-- Fixed header -->
-    <header class="header">
-        <div class="header-left">
-            <span class="header-name">Mattéo Pourcine</span>
-            <span class="header-sep">//</span>
-            <span class="header-role" id="header-role">AI Systems Engineer</span>
-        </div>
-        <div class="header-right">
-            <span class="header-hint" id="header-hint">click nodes to explore</span>
-            <button id="lang-toggle" class="control-btn" aria-label="Toggle language">
-                <span class="lang-text">EN</span>
-            </button>
-        </div>
-    </header>
+  <header class="intro">
+    <h1>Mattéo Pourcine</h1>
+    <p>
+      I'm an AI research engineer in Paris. I work on multimodal models (LLMs, vision-language models and
+      graph neural networks), mostly applied to <em>fact-checking</em>: deciding whether a post, made of
+      text and an image, is true, false, or impossible to judge, and showing the evidence.
+    </p>
+    <p>
+      Until November 2026 I was a research intern at Luqia (formerly CRIM) in Montréal, working on climate
+      misinformation. Before that I worked on bio-inspired motion detection
+      for neuromorphic hardware at Another Brain in Paris. I studied computer science at
+      <a href="https://www.utbm.fr/">UTBM</a> (engineering degree) and <a href="https://www.uqac.ca/">UQAC</a>
+      (master's, AI concentration).
+    </p>
+    <p class="available">I'm looking for research engineer positions, starting now.</p>
+    <nav class="links">
+      <a href="mailto:pourcinematteo@gmail.com">Email</a>
+      <span>/</span>
+      <a href="https://github.com/Glenrunc">GitHub</a>
+      <span>/</span>
+      <a href="https://www.linkedin.com/in/matt%C3%A9o-p-129b35220/">LinkedIn</a>
+    </nav>
+  </header>
 
-<!-- Globe viewport -->
-    <div id="graph-container">
-        <canvas id="globe-canvas"></canvas>
-        <div id="node-overlay"></div>
-    </div>
+  <section>
+    <h2>Research</h2>
 
-    <!-- Detail panel (slides in from right) -->
-    <aside id="detail-panel">
-        <div class="panel-header">
-            <span class="panel-path" id="panel-path">~/portfolio</span>
-            <button class="panel-close" id="panel-close">[×]</button>
-        </div>
-        <div class="panel-body" id="panel-body"></div>
-    </aside>
+    <article class="item">
+      <figure class="thumb" aria-hidden="true">
+        <svg viewBox="0 0 160 110">
+          <rect x="8" y="14" width="44" height="34" rx="3" class="fill-soft stroke"/>
+          <path d="M12 44 L24 30 L32 38 L38 32 L48 44 Z" class="fill-accent-soft"/>
+          <circle cx="40" cy="22" r="3.5" class="fill-accent"/>
+          <line x1="8" y1="60" x2="52" y2="60" class="stroke"/>
+          <line x1="8" y1="68" x2="46" y2="68" class="stroke"/>
+          <line x1="8" y1="76" x2="50" y2="76" class="stroke"/>
+          <line x1="8" y1="84" x2="34" y2="84" class="stroke"/>
+          <path d="M58 55 H72" class="stroke arrow"/>
+          <circle cx="86" cy="36" r="4" class="fill-ink"/>
+          <circle cx="104" cy="54" r="4" class="fill-ink"/>
+          <circle cx="84" cy="74" r="4" class="fill-ink"/>
+          <circle cx="100" cy="86" r="4" class="fill-ink"/>
+          <circle cx="102" cy="26" r="4" class="fill-ink"/>
+          <path d="M86 36 L104 54 L84 74 L100 86 M86 36 L102 26 M104 54 L100 86" class="stroke thin"/>
+          <path d="M112 55 H124" class="stroke arrow"/>
+          <circle cx="140" cy="55" r="13" class="fill-accent-soft"/>
+          <path d="M133 55 L138 60 L147 50" class="stroke-accent bold"/>
+        </svg>
+      </figure>
+      <div>
+        <h3>An Explainable AI Framework for Fact-Checking Environmental Claims from Text and Images</h3>
+        <p class="authors"><b>Mattéo Pourcine</b>, H. Ghodrati, R. Farah</p>
+        <p class="venue"><i>Frontiers in Artificial Intelligence</i>, under review</p>
+        <p class="tldr">
+          Checks environmental claims made in text and images with LLMs, vision-language models and graph neural
+          networks, and explains each verdict.
+        </p>
+      </div>
+    </article>
 
-    <!-- Zoom controls -->
-    <div class="zoom-controls">
-        <button class="zoom-btn" id="zoom-in" title="Zoom in">+</button>
-        <button class="zoom-btn" id="zoom-out" title="Zoom out">−</button>
-        <button class="zoom-btn zoom-reset" id="zoom-reset" title="Reset view">⌂</button>
-    </div>
+    <article class="item">
+      <figure class="thumb" aria-hidden="true">
+        <svg viewBox="0 0 160 110">
+          <path d="M20 22 L100 52 M20 55 L100 55 M20 88 L100 58 M56 38 L100 53 M56 72 L100 57" class="stroke thin"/>
+          <g class="jury">
+            <circle cx="20" cy="22" r="10" class="fill-soft stroke"/><text x="20" y="26">T</text>
+            <circle cx="20" cy="55" r="10" class="fill-soft stroke"/><text x="20" y="59">T</text>
+            <circle cx="20" cy="88" r="10" class="fill-soft stroke"/><text x="20" y="92">F</text>
+            <circle cx="56" cy="38" r="10" class="fill-soft stroke"/><text x="56" y="42">T</text>
+            <circle cx="56" cy="72" r="10" class="fill-soft stroke dashed"/><text x="56" y="76" class="muted-text">?</text>
+          </g>
+          <rect x="102" y="38" width="50" height="34" rx="4" class="fill-accent-soft"/>
+          <text x="127" y="53" class="label">true</text>
+          <text x="127" y="65" class="small">κ, Rasch</text>
+        </svg>
+      </figure>
+      <div>
+        <h3>Abstention-Aware Veracity Annotation of Multimodal Climate Posts with a Five-Model Jury</h3>
+        <p class="authors"><b>Mattéo Pourcine</b>, H. Ghodrati, R. Farah</p>
+        <p class="venue">arXiv preprint, forthcoming</p>
+        <p class="tldr">
+          Five vision-language models label 2,579 multimodal posts from the CliME corpus (116,055 annotations), and
+          may abstain when they cannot tell. We measure how reliable the jury is (κ, Rasch models) and how much the
+          labels depend on the annotation protocol.
+        </p>
+      </div>
+    </article>
+  </section>
 
-    <!-- Video Modal -->
-    <div id="video-modal" class="modal">
-        <div class="modal-content">
-            <span class="modal-close" id="modal-close">[×]</span>
-            <div class="video-wrapper">
-                <iframe id="video-iframe" src="" frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen></iframe>
-            </div>
-        </div>
-    </div>
+  <section>
+    <h2>Side projects</h2>
 
-    <!-- Terminal bar -->
-    <div id="term-output-box"></div>
-    <div id="term-bar">
-        <span class="term-ps1">matteo@portfolio:~$</span>
-        <span id="term-display"></span><span class="term-cursor">_</span>
-        <input id="term-input" type="text" autocomplete="off" spellcheck="false" aria-label="terminal">
-    </div>
+    <article class="item">
+      <figure class="thumb" aria-hidden="true">
+        <svg viewBox="0 0 160 110">
+          <g class="fill-soft stroke">
+            <ellipse cx="22" cy="20" rx="14" ry="5"/><path d="M8 20 V34 A14 5 0 0 0 36 34 V20"/>
+            <ellipse cx="22" cy="52" rx="14" ry="5"/><path d="M8 52 V66 A14 5 0 0 0 36 66 V52"/>
+            <ellipse cx="22" cy="84" rx="14" ry="5"/><path d="M8 84 V98 A14 5 0 0 0 36 98 V84"/>
+          </g>
+          <path d="M40 28 L60 46 M40 60 H60 M40 92 L60 74" class="stroke thin"/>
+          <path d="M62 30 H108 L92 56 V82 L78 90 V56 Z" class="fill-accent-soft"/>
+          <path d="M110 60 H122" class="stroke arrow"/>
+          <rect x="126" y="34" width="28" height="12" rx="2" class="fill-soft stroke"/>
+          <rect x="126" y="54" width="28" height="12" rx="2" class="fill-soft stroke"/>
+          <rect x="126" y="74" width="28" height="12" rx="2" class="fill-accent"/>
+        </svg>
+      </figure>
+      <div>
+        <h3><a href="https://github.com/Glenrunc/sysrev-search">sysrev-search</a></h3>
+        <p class="venue">Open-source tool, early development</p>
+        <p class="tldr">
+          Automates the search phase of a systematic review, which usually takes one to two weeks: search strings in
+          each database's own syntax, direct search of open sources (OpenAlex, PubMed, Europe PMC, Semantic Scholar,
+          arXiv), deduplication with a merge log, citation chasing and PRISMA-S reporting. Web interface and MCP server.
+        </p>
+        <p class="item-links"><a href="https://github.com/Glenrunc/sysrev-search">code</a></p>
+      </div>
+    </article>
 
-    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-    <script src="./script.js"></script>
+    <article class="item">
+      <figure class="thumb" aria-hidden="true">
+        <svg viewBox="0 0 160 110">
+          <rect x="8" y="10" width="144" height="90" rx="4" class="fill-soft stroke"/>
+          <g class="code">
+            <rect x="18" y="22" width="22" height="6" rx="1" class="fill-ink"/>
+            <rect x="44" y="22" width="40" height="6" rx="1" class="fill-ink faint"/>
+            <rect x="28" y="36" width="30" height="6" rx="1" class="fill-ink faint"/>
+            <rect x="62" y="36" width="46" height="6" rx="1" class="fill-accent"/>
+            <rect x="28" y="50" width="18" height="6" rx="1" class="fill-ink faint"/>
+            <rect x="50" y="50" width="34" height="6" rx="1" class="fill-accent"/>
+            <rect x="88" y="50" width="26" height="6" rx="1" class="fill-ink faint"/>
+            <rect x="28" y="64" width="52" height="6" rx="1" class="fill-ink faint"/>
+            <rect x="18" y="78" width="12" height="6" rx="1" class="fill-ink"/>
+            <rect x="34" y="78" width="38" height="6" rx="1" class="fill-accent"/>
+          </g>
+        </svg>
+      </figure>
+      <div>
+        <h3><a href="https://github.com/Glenrunc/ai-code-anonymization">Anonymising customer data when coding with AI assistants</a></h3>
+        <p class="venue">Scoping review, in progress</p>
+        <p class="tldr">
+          What is known about keeping customer data out of the prompts sent to AI coding assistants? A scoping review
+          (PICOC framework, PRISMA-ScR reporting) whose search phase runs on sysrev-search.
+        </p>
+        <p class="item-links"><a href="https://github.com/Glenrunc/ai-code-anonymization">protocol &amp; code</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Elsewhere</h2>
+    <p>
+      I made a short documentary, <a href="https://www.youtube.com/watch?v=DI0o6LZMoyY">Quantum entanglement: a scientific
+      history</a>, around a conversation with a mathematician who works on the geometry of quantum mechanics.
+      Older code, from compilers to a CNN written in plain C++, is on <a href="https://github.com/Glenrunc?tab=repositories">GitHub</a>.
+    </p>
+  </section>
+
+  <footer>Last updated December 2026</footer>
+
+</main>
 </body>
 </html>
